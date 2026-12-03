@@ -1,0 +1,76 @@
+# TÀI LIỆU NỘI BỘ CÔNG TY GREENMART
+
+## 1. Tổng quan
+
+GreenMart là chuỗi cửa hàng thực phẩm hữu cơ được thành lập tại Đà Nẵng vào năm 2019.
+Công ty hiện có 12 cửa hàng tại Đà Nẵng, Huế và Quảng Nam. Trụ sở chính đặt tại
+125 đường Nguyễn Văn Linh, quận Hải Châu, Đà Nẵng.
+
+GreenMart bán rau củ hữu cơ, thực phẩm khô, đồ uống và các sản phẩm chăm sóc cá nhân.
+Mục tiêu của công ty là giảm 40% lượng bao bì nhựa dùng một lần trước tháng 12 năm 2027.
+
+## 2. Chương trình thành viên GreenPoint
+
+Khách hàng đăng ký GreenPoint miễn phí bằng số điện thoại. Với mỗi 10.000 đồng thanh toán,
+khách hàng nhận được 1 điểm. Điểm chỉ được tính trên giá trị sản phẩm sau khi đã áp dụng
+mã giảm giá và không bao gồm phí giao hàng.
+
+Khách hàng được chia thành ba hạng:
+
+- Hạng Seed: từ 0 đến 499 điểm, được giảm 2% vào ngày sinh nhật.
+- Hạng Leaf: từ 500 đến 1.499 điểm, được giảm 5% vào ngày sinh nhật và miễn phí giao hàng
+  cho đơn từ 300.000 đồng.
+- Hạng Tree: từ 1.500 điểm trở lên, được giảm 10% vào ngày sinh nhật, miễn phí giao hàng
+  cho đơn từ 200.000 đồng và được tham gia sự kiện dùng thử sản phẩm mới.
+
+Điểm GreenPoint hết hạn sau 12 tháng kể từ ngày phát sinh. Điểm không thể đổi thành tiền mặt
+nhưng có thể dùng để giảm giá: 100 điểm tương đương 10.000 đồng. Mỗi đơn hàng chỉ được dùng
+tối đa 500 điểm.
+
+## 3. Chính sách giao hàng
+
+GreenMart giao hàng từ 08:00 đến 21:00 hằng ngày. Đơn đặt trước 17:00 được giao trong ngày
+nếu địa chỉ nằm trong bán kính 10 km tính từ cửa hàng gần nhất. Đơn đặt sau 17:00 có thể được
+chuyển sang ngày hôm sau.
+
+Phí giao hàng tiêu chuẩn là 25.000 đồng. Đơn hàng từ 500.000 đồng được miễn phí giao hàng
+cho mọi khách hàng. Thành viên Leaf và Tree có thêm quyền miễn phí theo ngưỡng riêng được
+nêu trong chương trình GreenPoint.
+
+Hàng đông lạnh chỉ được giao trong bán kính 7 km. Nếu đơn có cả hàng đông lạnh và hàng thường,
+giới hạn 7 km được áp dụng cho toàn bộ đơn hàng. GreenMart chưa giao hàng ra ngoài ba tỉnh,
+thành phố gồm Đà Nẵng, Huế và Quảng Nam.
+
+## 4. Đổi trả và hoàn tiền
+
+Rau củ tươi có thể được yêu cầu đổi hoặc hoàn tiền trong vòng 24 giờ sau khi nhận hàng nếu
+bị hỏng hoặc không đúng sản phẩm. Thực phẩm khô và đồ uống có thời hạn đổi trả là 7 ngày,
+với điều kiện sản phẩm chưa mở và còn hóa đơn.
+
+Sản phẩm chăm sóc cá nhân không được đổi trả sau khi đã mở niêm phong. Tuy nhiên, nếu sản phẩm
+bị lỗi từ nhà sản xuất, khách hàng có thể yêu cầu đổi trong vòng 14 ngày. Khách hàng cần cung cấp
+ảnh sản phẩm và mã đơn hàng khi gửi yêu cầu.
+
+Hoàn tiền qua ví điện tử mất từ 1 đến 3 ngày làm việc. Hoàn tiền về thẻ ngân hàng mất từ 5 đến
+10 ngày làm việc. Điểm GreenPoint đã dùng trong đơn bị hủy sẽ được hoàn lại trong vòng 24 giờ.
+
+## 5. Dịch vụ khách hàng
+
+Khách hàng có thể liên hệ qua số 1900 6868 từ 08:00 đến 20:00, thứ Hai đến thứ Bảy.
+Email hỗ trợ là hotro@greenmart.example. Yêu cầu gửi qua email thường được phản hồi trong
+hai ngày làm việc.
+
+Đối với khiếu nại về thực phẩm có dấu hiệu gây ảnh hưởng sức khỏe, khách hàng nên ngừng sử dụng
+sản phẩm và gọi ngay đường dây nóng. Những trường hợp này được chuyển trực tiếp cho bộ phận
+an toàn thực phẩm và được ưu tiên phản hồi trong vòng 4 giờ.
+
+## 6. Ví dụ áp dụng chính sách
+
+Một thành viên Leaf đặt đơn trị giá 350.000 đồng sau giảm giá sẽ được miễn phí giao hàng,
+vì đơn đã vượt ngưỡng 300.000 đồng dành cho hạng Leaf.
+
+Một khách hàng hạng Seed đặt đơn 450.000 đồng vẫn phải trả 25.000 đồng phí giao hàng,
+vì chưa đạt ngưỡng miễn phí chung 500.000 đồng.
+
+Một thành viên Tree có 1.800 điểm có thể dùng tối đa 500 điểm cho một đơn hàng,
+tương đương mức giảm 50.000 đồng. Số điểm còn lại tiếp tục có hiệu lực đến ngày hết hạn.
